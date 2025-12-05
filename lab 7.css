@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    background: #fdf7c3;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+    padding: 25px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: #00085a;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #00085a;
+    font-size: 17px;
+}
+
+nav a.active {
+    font-weight: bold;
+}
+
+.socials a {
+    margin-left: 12px;
+    color: #00085a;
+    font-size: 18px;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.left-text {
+    max-width: 500px;
+}
+
+.hello {
+    font-size: 20px;
+    color: #00085a;
+}
+
+.big-title {
+    font-size: 60px;
+    font-weight: 900;
+    color: #00085a;
+    line-height: 1.1;
+}
+
+.location {
+    margin: 10px 0 25px;
+    color: #333;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: 2px solid #c8b100;
+    background: #fff6a3;
+    color: #000;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ---------------- PHOTO ---------------- */
+.photo-box {
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid #e7dda5;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ---------------- CONTENT PAGES ---------------- */
+.content {
+    padding: 40px 60px;
+}
+
+.post, .project-card {
+    background: #fff4a9;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .photo-box {
+        margin-top: 30px;
+    }
+}
